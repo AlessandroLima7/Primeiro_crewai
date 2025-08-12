@@ -1,0 +1,17 @@
+pesquisador_task:
+  description: >
+    Conduzir uma pesquisa aprofundada sobre {topic}
+    Certifique-se de encontrar qualquer informação interessante e relevante,
+    considerando que o ano atual é {current_year}.
+  expected_output: >
+    Uma lista com 10 tópicos (bullet points) contendo as informações mais relevantes sobre {topic}
+  agent: pesquisador
+
+analista_task:
+  description: >
+    Revisar o contexto recebido e expandir cada tópico em uma seção completa para um relatório.
+    Certifique-se de que o relatório seja detalhado e contenha todas as informações relevantes.
+  expected_output: >
+    Um relatório completo com os principais tópicos, cada um com uma seção cheia de informações.
+    Formatado em markdown sem '```'
+  agent: analista_de_relatorios
